@@ -69,7 +69,6 @@ transform:scale(1.1);
 }
 
 
-
 .container{
 margin-top:50px;
 margin-left:25%;
@@ -80,7 +79,6 @@ align-items:center;
 padding:40px 0;
  
 }
-
 
 
 .post-user{
@@ -225,19 +223,19 @@ transition:0.3s;
 
 
 .btn-like{
-color:#e91e63;
+color:black;
 }
 
 .btn-like:hover{
 background:#ffe6f0;
-transform:scale(1.05);
+transform:scale(1.15);
 }
 
 .btn-coment{
-color:#1877f2;
+color:black;
 }
 
 .btn-coment:hover{
 background:#e3f2fd;
-transform:scale(1.05);
+transform:scale(1.15);
 }
